@@ -1,0 +1,22 @@
+# Dependencies - jangan pernah di-upload ke GitHub
+node_modules/
+
+# Database file - data user tersimpan di server panel, bukan di sini
+bot.db
+bot.db-shm
+bot.db-wal
+
+# File environment - RAHASIA! jangan pernah di-upload
+.env
+
+# File sampah dari proses debugging
+fix.js
+patch_bot.js
+patch_modules.js
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
